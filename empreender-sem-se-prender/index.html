@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#ef9a57">
+  <meta name="description" content="Trilha de aprendizagem Empreender sem se prender.">
+  <title>Empreender sem se prender | Trilha</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Abrir ou fechar menu" aria-expanded="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+    </button>
+
+    <a class="brand" href="#inicio" id="brand-home" aria-label="Empreender sem se prender - início">
+      <img class="brand-mark" src="assets/logo.webp" alt="Logo Empreender sem se prender" width="68" height="68">
+      <span class="brand-copy"><strong>empreender</strong><small>sem se prender</small></span>
+    </a>
+
+    <div class="header-progress" aria-label="Progresso geral da trilha">
+      <span id="header-progress-text">0 aulas concluídas</span>
+      <span class="header-progress-track"><span id="header-progress-fill"></span></span>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navegação da trilha">
+      <div class="sidebar-top">
+        <p class="sidebar-kicker">SUA JORNADA</p>
+        <h2>Trilha de aprendizagem</h2>
+        <div class="sidebar-progress-copy">
+          <span>Seu progresso</span>
+          <strong id="sidebar-progress-percent">0%</strong>
+        </div>
+        <div class="progress-track"><span id="sidebar-progress-fill"></span></div>
+      </div>
+      <nav id="module-nav" class="module-nav" aria-label="Módulos e aulas"></nav>
+      <div class="sidebar-bottom">
+        <button class="summary-nav-button" id="summary-nav-button" type="button">
+          <span class="summary-nav-icon" aria-hidden="true">✓</span>
+          <span><strong>11. Resumo</strong><small>Conclusão da trilha</small></span>
+        </button>
+        <button class="reset-progress" id="reset-progress" type="button">Zerar meu progresso</button>
+      </div>
+    </aside>
+
+    <main class="main-content" id="main-content" tabindex="-1">
+      <!-- O conteúdo desta área é montado pelo arquivo js/app.js. -->
+      <section class="loading-state"><span class="loading-dot"></span> Preparando sua trilha...</section>
+    </main>
+
+    <aside class="ad-rail" aria-label="Espaço para publicidade">
+      <div class="ad-label">PUBLICIDADE</div>
+      <div class="ad-slot" id="google-ad-slot">
+        <span class="ad-placeholder-icon" aria-hidden="true">＋</span>
+        <strong>Espaço para anúncio</strong>
+        <p>Insira aqui o código do Google Ads.</p>
+      </div>
+      <!-- GOOGLE ADS: insira o código do anúncio nesta área. Consulte o README.md. -->
+    </aside>
+  </div>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/content.js"></script>
+  <script src="js/lesson-content.js"></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
